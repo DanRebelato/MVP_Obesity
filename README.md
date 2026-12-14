@@ -2,7 +2,7 @@
 
 Análise exploratória e pré-processamento da base *Estimation of Obesity Levels Based On Eating Habits and Physical Condition* (UCI Machine Learning Repository, id 544).
 
-## O que o trabalho faz
+## O que este trabalho faz
 
 - Examina a qualidade da base (duplicatas, valores intermediários em escalas de questionário, valores extremos).
 - Verifica se o rótulo `NObeyesdad` é coerente com o IMC calculado (H1) e como gênero, hábitos e histórico familiar se distribuem entre as classes (H2).
